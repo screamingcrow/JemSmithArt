@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Practical vs Digital Workflows Part 1</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/dark.css">
+    <style>
+        body, h1, h2, h3, h4, h5 {
+            font-family: "Poppins", sans-serif
+        }
+
+        body {
+            font-size: 16px;
+        }
+
+        .w3-half img {
+            margin-bottom: -6px;
+            margin-top: 16px;
+            opacity: 0.8;
+            cursor: pointer
+        }
+
+            .w3-half img:hover {
+                opacity: 1
+            }
+
+        /* Create two equal columns that sits next to each other */
+        .column {
+            -ms-flex: 50%; /* IE 10 */
+            flex: 50%;
+            padding: 0 4px;
+        }
+
+        #MessageBox {
+            height: 200px;
+        }
+
+        .column img {
+            margin-top: 8px;
+            vertical-align: middle;
+        }
+
+        .row {
+            display: -ms-flexbox; /* IE 10 */
+            display: flex;
+            -ms-flex-wrap: wrap; /* IE 10 */
+            flex-wrap: wrap;
+            padding: 0 4px;
+        }
+
+        #virtcent {
+            text-align: center;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .flex-container {
+            display: flex;
+            background-color: #1e1e24;
+        }
+
+        .flex-container {
+            display: flex;
+            background-color: #1e1e24;
+            flex-wrap: wrap;
+            flex-direction: row;
+        }
+
+        .flex-container-child {
+            border-radius: 25px;
+            background-color: #131316;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            max-width: 340px;
+            hight: 3000px;
+            text-align: center;
+        }
+
+        .mini-flex-container {
+            display: flex;
+            background-color: #131316;
+            flex-wrap: wrap;
+            flex-direction: row;
+        }
+
+            .mini-flex-container > div {
+                border-radius: 15px;
+                margin: 2px;
+                padding: 5px;
+                font-size: 15px;
+            }
+
+		
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar/menu -->
+    <nav class="w3-sidebar w3-indigo w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:300px;font-weight:bold;" id="mySidebar">
+        <br>
+        <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-hide-large w3-display-topleft" style="width:100%;font-size:22px">Close Menu</a>
+        <div class="w3-container">
+            <h3 class="w3-padding-64"><img src="images/JemLogoOpen_White.png" style="width:100%;height:100%" alt="logo"><b><!--Jemma Smith<br>--><br>Game Designer</b></h3>
+        </div>
+        <div class="w3-bar-block">
+            <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a>
+            <a href="index.html#Portfolio" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Portfolio</a>
+            <a href="index.html#About" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">About</a>
+            <a href="index.html#contact" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Contact</a>
+            <a href="DevLogs.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Dev Logs</a>
+        </div>
+    </nav>
+
+    <!-- Top menu on small screens -->
+    <header class="w3-container w3-top w3-hide-large w3-indigo w3-xlarge w3-padding">
+        <a href="javascript:void(0)" class="w3-button w3-indigo w3-margin-right" onclick="w3_open()">☰</a>
+        <img src="images/JemLogoOpen_White.png" style="width:15%;height:15%;" alt="logo">
+        <!--<span>Jemma Smith</span>-->
+    </header>
+
+    <!-- Overlay effect when opening sidebar on small screens -->
+    <div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+    <!-- !PAGE CONTENT! -->
+    <div class="w3-main" style="margin-left:340px;margin-right:40px">
+
+
+
+        <!-- Code Header -->
+        <div class="w3-container" style="margin-top:80px" id="showcase">
+            <h1 class="w3-xxxlarge "><b>Comparing Digital And Physical Asset Production Methods. Part 1: Introduction, Pitch And Project Goals</b></h1>
+            <h4>29/09/2026</h4>
+        </div>
+       
+        <h2>Introduction:</h2>
+        <p>
+            I have always loved learning how things work and how they were made. a huge part of my childhood was spent watching the behind the scenes content of DVDs. My interest evolved from learning about physical sets and props, to digital effects, witch eventually lead to me learning about designing and programming games. I would like to take some time improving my artistic ability specifically when it comes to texturing and weathering models, specifically comparing how the techniques and workflows of a practical models differs to that of digital models.
+        </p>
+        <h2>The Plan:</h2>
+        <p>
+            I plan to do this by creating a digital 3D model of a ship, texturing and weathering it insubstance painter, then building and painting a physical model kit of that same ship, then if time allows retexturing the digital model utilizing techniques I have learned. The reason I am will be using a model kit for the practical side of this project is because this project is to test my ability to paint/texture, not my modeling/ scratch building skills. For the ship I will be creating Thunderbird 4 from Jerry Andersons 1960s show Thunderbirds. 
+            <br> I chose this craft in particular because of several factors:
+            <br> - It is at a small enough scale that the interior is clearly visible, and thus creates more interesting and varied modeling techniques.
+            <br> - The craft in Thunderbirds are all smooth and "bubble like" so any detail isn't created with greebling (physical bits and bobs on a model that imply purpose (vents, hatches, rivets and boxes.)
+            <br> - The main detailing that will be needed is panel lining (show or imply the panels of the ship) and weathering (making it look warn and dirty)
+            <br> - the model kit I plan to build (made by AIP) includes lights, an aspect I would really like to incorporate.
+        </p>
+        <h2>Modelling The Ship:</h2>
+        <div class="row">
+            <div class="column"> 
+                <p>
+                    Due to the texturing of the ship being the primary goal of this project, I will model the ship as part of this introduction and the next entry can talk about the texturing of the model. Starting in blender I set up a grid of my reference image allowing me to see it from all angles to ensure consistency and accuracy.  I am prone to agonising over tiney little details attempting to be as true to the original as possible, one of my main goals in this is to not get caught in this mindset. I feel that Thunderbirds is a great project to tackle this on, as there are several inconsistencies between the different miniatures used in the show (partly due to the odd production order), and the reference images I’m using. I’m aware that I am unable to perfectly recreate each panel line, smudge, decal and point of weathering. Most of the process was blocking out the shapes with a low poly mesh, that was then subdivided, for additional control over the shape without resorting to adding unnecessary geometry, I used the edge crease tool which affects the shape of the subdivided mesh. After the mesh was completed to my satisfaction I unwrapped the UVs. I am aware that some elements a very heavy on a mesh density front, but it is not to an excessive extent and the final product is supposed to be a test of my texturing ability, not my modelling skills. I’m very happy with the progress of the project so far, even without texture it is clearly identifiable as Thunderbird 4. Although leaving the window blank felt weird to me, even though im aware that it will be made via textures. 
+
+                </p>
+            </div>
+            <div class="column"> 
+                     <!-- slideshow -->
+  
+		<div class="slideshow-container">
+
+		<!-- Full-width images with number and caption text -->
+		<div class="mySlides fade">
+			<div class="numbertext">1 / 3</div>
+			<img src="images/DVP_1/1.png" style="width:100%">
+			<div class="text">Subdivided mesh with LowPoly wierframe.</div>
+		</div>
+
+		<div class="mySlides fade">
+			<div class="numbertext">2 / 3</div>
+			<img src="images/DVP_1/2.png" style="width: 100%;">
+			<div class="text">Model in Reference Matrix.</div>
+		</div>
+
+		<div class="mySlides fade">
+			<div class="numbertext">3 / 3</div>
+			<img src="images/DVP_1/3.png" style="width:100%">
+			<div class="text">Final model and UV Map.</div>
+		</div>
+		
+		
+
+		<!-- Next and previous buttons -->
+		<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+		<a class="next" onclick="plusSlides(1)">&#10095;</a>
+		</div>
+		<br>
+
+		<!-- The dots/circles -->
+		<div style="text-align:center">
+		<span class="dot" onclick="currentSlide(1)"></span>
+		<span class="dot" onclick="currentSlide(2)"></span>
+		<span class="dot" onclick="currentSlide(3)"></span>
+		</div>
+		</div>
+
+            </div>
+
+
+        </div>
+       
+
+
+    
+
+  
+	  
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+ 
+    
+
+    <!-- W3.CSS Container -->
+    <div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">w3.css</a></p></div>
+
+    <script>// Script to open and close sidebar
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+}</script>
+
+</body>
+</html>
